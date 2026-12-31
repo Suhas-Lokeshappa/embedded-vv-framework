@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+reports/
+
+# Environment variables and secrets
+.env
+.env.*
