@@ -15,7 +15,8 @@ Scope: Initial framework release
 | FW-FR-003 | The framework shall provide a reusable interface for communicating with the system under test. | System tests interact with the target through the defined interface. |
 | FW-FR-004 | The framework shall associate requirements-based test cases with requirement identifiers. | Test results contain the applicable requirement identifiers. |
 | FW-FR-005 | The framework shall generate machine-readable test execution results. | Results contain test identifiers, outcomes and execution durations. |
-| FW-FR-006 | The framework shall indicate unsuccessful test execution using a non-zero process exit code. | A deliberately failing test produces a non-zero exit code. |
+| FW-FR-006 | The framework shall return a non-zero process exit code when a test fails, test collection encounters an error, or no tests are collected. | A passing suite returns zero. A failing suite, collection error and empty test suite each return a non-zero exit code. |
+| FW-FR-007 | The framework shall generate a persistent execution log containing test run events and execution errors. | A test run produces a log containing run start and completion events. A deliberately introduced execution error is recorded. |
 
 ## 3. V&V Framework Non-Functional Requirements
 
